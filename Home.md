@@ -1,4 +1,5 @@
-# Wizardry specification sheet(ja)
+# requirements document(ja)
+Wizardry  
 a unity-based reading management app for Android/iOS  
 <br>
 
