@@ -39,5 +39,5 @@ a unity-based reading management app for Android/iOS
 <br>
 
 ## 機能
-[[機能|functional_requirements]]
+[[機能|Function]]
 
