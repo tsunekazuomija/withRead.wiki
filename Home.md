@@ -1,5 +1,5 @@
 # requirements document(ja)
-Wizardry  
+withRead  
 a unity-based reading management app for Android/iOS  
 <br>
 
