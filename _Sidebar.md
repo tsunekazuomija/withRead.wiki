@@ -4,8 +4,9 @@ Japanese
 - [[仕様書|仕様書]]
 - [[クレジット|クレジット]]
 
-English
+<!-- English
 - [[home(en)|HomeEn]]
 - [[proposal|proposal]]
 - [[specification|specification]]
 - [[credit|credit]]
+-->
