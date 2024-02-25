@@ -37,6 +37,3 @@ a unity-based reading management app for Android/iOS
 スタンドアローンで機能するアプリとしてリリースすることを目指す。  
 <br>
 
-## 機能
-[[機能|Function]]
-
