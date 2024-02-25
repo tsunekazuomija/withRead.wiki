@@ -1,4 +1,3 @@
-# requirements document(ja)
 withRead  
 a unity-based reading management app for Android/iOS  
 <br>
